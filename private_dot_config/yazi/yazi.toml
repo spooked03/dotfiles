@@ -9,6 +9,7 @@ obsidian = [
 [open]
 prepend_rules = [
   { url = "*.sln", use = ["rider", "edit", "reveal"] },
+  { url = "*.slnx", use = ["rider", "edit", "reveal"] },
   { url = "*.md", use = ["obsidian", "edit", "reveal"] },
   { mime = "text/markdown", use = ["obsidian", "edit", "reveal"] },
 ]
