@@ -1,4 +1,7 @@
 [opener]
+edit = [
+  { run = 'kate %s', desc = "Kate", for = "linux", orphan = true },
+]
 rider = [
   { run = 'rider %s', desc = "Rider", for = "linux", orphan = true },
 ]
@@ -12,4 +15,5 @@ prepend_rules = [
   { url = "*.slnx", use = ["rider", "edit", "reveal"] },
   { url = "*.md", use = ["obsidian", "edit", "reveal"] },
   { mime = "text/markdown", use = ["obsidian", "edit", "reveal"] },
+  { mime = "text/*", use = ["edit", "reveal"] },
 ]
