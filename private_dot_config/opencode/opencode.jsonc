@@ -18,20 +18,18 @@
         "BLENDER_PORT": "9876"
       }
     },
-    "servers": {
-      "chrome-brightspace": {
-        "type": "local",
-        "disabled": true,
-        "command": [
-          "npx",
-          "-y",
-          "chrome-devtools-mcp@latest",
-          "--executable-path=/usr/bin/helium-browser",
-          "--user-data-dir=/home/nessie/.local/share/helium-brightspace-profile",
-          "--no-usage-statistics",
-          "--no-performance-crux"
-        ]
-      }
+    "chrome-brightspace": {
+      "type": "local",
+      "enabled": false,
+      "command": [
+        "npx",
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--executable-path=/usr/bin/helium-browser",
+        "--user-data-dir=/home/nessie/.local/share/helium-brightspace-profile",
+        "--no-usage-statistics",
+        "--no-performance-crux"
+      ]
     }
   }
 }
