@@ -1,0 +1,66 @@
+# Third-party agent skills, pulled from upstream instead of vendored in this repo.
+# Force an update with: chezmoi apply --refresh-externals
+
+[".agents/skills/docx"]
+    type = "archive"
+    url = "https://github.com/anthropics/skills/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/docx/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/pptx"]
+    type = "archive"
+    url = "https://github.com/anthropics/skills/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/pptx/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/defuddle"]
+    type = "archive"
+    url = "https://github.com/kepano/obsidian-skills/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 5
+    include = ["*/plugins/obsidian/skills/defuddle/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/json-canvas"]
+    type = "archive"
+    url = "https://github.com/kepano/obsidian-skills/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 5
+    include = ["*/plugins/obsidian/skills/json-canvas/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/knap"]
+    type = "archive"
+    url = "https://github.com/kepano/obsidian-skills/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 5
+    include = ["*/plugins/obsidian/skills/knap/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/obsidian-bases"]
+    type = "archive"
+    url = "https://github.com/kepano/obsidian-skills/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 5
+    include = ["*/plugins/obsidian/skills/obsidian-bases/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/obsidian-cli"]
+    type = "archive"
+    url = "https://github.com/kepano/obsidian-skills/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 5
+    include = ["*/plugins/obsidian/skills/obsidian-cli/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/obsidian-markdown"]
+    type = "archive"
+    url = "https://github.com/kepano/obsidian-skills/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 5
+    include = ["*/plugins/obsidian/skills/obsidian-markdown/**"]
+    refreshPeriod = "168h"
