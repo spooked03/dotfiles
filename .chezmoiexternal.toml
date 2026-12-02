@@ -64,3 +64,10 @@
     stripComponents = 5
     include = ["*/plugins/obsidian/skills/obsidian-markdown/**"]
     refreshPeriod = "168h"
+# Not exact: the launcher downloads its engine binary into scripts/bin on first run.
+[".agents/skills/impeccable"]
+    type = "archive"
+    url = "https://github.com/pbakaus/impeccable/archive/HEAD.tar.gz"
+    stripComponents = 4
+    include = ["*/.agents/skills/impeccable/**"]
+    refreshPeriod = "168h"
