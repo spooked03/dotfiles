@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linear": {
+      "disabled": false,
+      "serverUrl": "https://mcp.linear.app/mcp"
+    }
+  }
+}
