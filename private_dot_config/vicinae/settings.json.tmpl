@@ -72,6 +72,20 @@
             "defaultFilter": "all"
          }
       },
+      "@leonkohli/store.vicinae.process-manager": {
+         "preferences": {
+            "refresh-interval": "2000",
+            "sort-by-memory": false,
+            "show-system-processes": false,
+            "show-pid": true,
+            "show-path": false,
+            "search-in-paths": true,
+            "search-in-pid": true,
+            "close-window-after-kill": false,
+            "clear-search-after-kill": false,
+            "process-limit": "100"
+         }
+      },
       "@luolei/store.raycast.karakeep": {
 {{ if eq (get . "deviceRole") "laptop" }}         "enabled": false
 {{ else }}         "preferences": {
@@ -128,6 +142,14 @@
             }
          }
 {{ end }}      },
+      "@selfxplanatorium/store.vicinae.fff-search": {
+         "preferences": {
+            "roots": "~",
+            "editorInTerminal": false,
+            "showPreview": true,
+            "followSymlinks": false
+         }
+      },
       "applications": {
          "preferences": {
             "defaultAction": "launch",

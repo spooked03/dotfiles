@@ -13,5 +13,10 @@
     },
     "github.copilot.nextEditSuggestions.enabled": true,
     "chat.mcp.gallery.enabled": false,
+    "window.titleBarStyle": "custom",
+    "window.commandCenter": true,
+    "markdown-mermaid.languages": [
+        "mermaid"
+    ],
     "workbench.colorTheme": "Gruvbox Dark Soft"
 }

@@ -5,7 +5,7 @@ end
 zoxide init fish | source
 fzf --fish | source
 
-alias yay="paru"
+#alias yay="paru"
 alias nano="micro"
 alias s="kitten ssh"
 

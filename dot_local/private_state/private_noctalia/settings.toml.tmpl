@@ -1,4 +1,4 @@
-config_version = 16
+config_version = 20
 
 [bar.default]
 end = [ "media", "group:g3", "group:g2", "group:g1", "battery", "control-center", "session" ]
@@ -45,6 +45,40 @@ enabled = true
 
 [control_center.media]
 show_visualizer = false
+
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+pre_action_fade_seconds = 5
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 120.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 7200.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    locked_timeout = 5.0
+    timeout = 80.0
+
+[location]
+address = {{ get . "noctaliaLocation" | default "" | quote }}
 
 [lockscreen_widgets]
 enabled = false
@@ -141,7 +175,7 @@ widget_order = [ "lockscreen-login-box@DP-2", "lockscreen-login-box@HDMI-A-1", "
         show_weather = true
 
 [shell]
-font_family = "Inter"
+font_family = "Noto Sans"
 
     [shell.screenshot]
     annotate = true
@@ -156,14 +190,26 @@ mode = "dark"
 source = "builtin"
 wallpaper_scheme = "m3-content"
 
+    [theme.templates]
+    enable_community_templates = true
+
 [wallpaper]
-directory = "/home/nessie/Pictures/wallpapers"
+directory = "{{ .chezmoi.homeDir }}/Pictures/wallpapers"
 
     [wallpaper.default]
-    path = "/home/nessie/Pictures/wallpapers/__amamiya_ren_takamaki_ann_sakura_futaba_niijima_makoto_okumura_haru_and_3_more_persona_and_1_more_drawn_by_toto_caaaaarrot__ad9e1c64cd67d411edff21ddd3c54072.jpg"
+    path = "{{ .chezmoi.homeDir }}/Pictures/wallpapers/__amamiya_ren_takamaki_ann_sakura_futaba_niijima_makoto_okumura_haru_and_3_more_persona_and_1_more_drawn_by_toto_caaaaarrot__ad9e1c64cd67d411edff21ddd3c54072.jpg"
 
     [wallpaper.last]
-    path = "/home/nessie/Pictures/wallpapers/__amamiya_ren_takamaki_ann_sakura_futaba_niijima_makoto_okumura_haru_and_3_more_persona_and_1_more_drawn_by_toto_caaaaarrot__ad9e1c64cd67d411edff21ddd3c54072.jpg"
+    path = "{{ .chezmoi.homeDir }}/Pictures/wallpapers/__amamiya_ren_takamaki_ann_sakura_futaba_niijima_makoto_okumura_haru_and_3_more_persona_and_1_more_drawn_by_toto_caaaaarrot__ad9e1c64cd67d411edff21ddd3c54072.jpg"
+
+    [wallpaper.monitors.DP-2]
+    path = "{{ .chezmoi.homeDir }}/Pictures/wallpapers/__amamiya_ren_takamaki_ann_sakura_futaba_niijima_makoto_okumura_haru_and_3_more_persona_and_1_more_drawn_by_toto_caaaaarrot__ad9e1c64cd67d411edff21ddd3c54072.jpg"
+
+    [wallpaper.monitors.DP-3]
+    path = "{{ .chezmoi.homeDir }}/Pictures/wallpapers/__amamiya_ren_takamaki_ann_sakura_futaba_niijima_makoto_okumura_haru_and_3_more_persona_and_1_more_drawn_by_toto_caaaaarrot__ad9e1c64cd67d411edff21ddd3c54072.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "{{ .chezmoi.homeDir }}/Pictures/wallpapers/__amamiya_ren_takamaki_ann_sakura_futaba_niijima_makoto_okumura_haru_and_3_more_persona_and_1_more_drawn_by_toto_caaaaarrot__ad9e1c64cd67d411edff21ddd3c54072.jpg"
 
 [widget.active_window]
 display = "icon_and_text"
@@ -172,9 +218,6 @@ display = "icon_and_text"
 enabled = false
 
 [widget.control-center]
-enabled = false
-
-[widget.launcher]
 enabled = false
 
 [widget.notifications]
