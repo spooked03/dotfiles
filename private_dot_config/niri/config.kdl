@@ -10,6 +10,7 @@ hotkey-overlay {
 environment {
     XDG_CURRENT_DESKTOP "niri"
     QT_QPA_PLATFORMTHEME "kde"
+    GTK_USE_PORTAL "1"
     SSH_AUTH_SOCK "/run/user/1000/ssh-agent.socket"
 }
 prefer-no-csd
