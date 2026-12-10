@@ -3,6 +3,10 @@
     "linear": {
       "disabled": false,
       "serverUrl": "https://mcp.linear.app/mcp"
+    },
+    "linear-personal": {
+      "disabled": false,
+      "serverUrl": "https://mcp.linear.app/mcp"
     }
   }
 }

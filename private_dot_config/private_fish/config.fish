@@ -46,4 +46,5 @@ function fr --description 'Interactively search file contents'
 end
 
 set -gx PATH /opt/cuda/bin $PATH
+fish_add_path -g /home/nessie/.cargo/bin
 set -gx LD_LIBRARY_PATH /opt/cuda/lib64 $LD_LIBRARY_PATH
