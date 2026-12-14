@@ -71,3 +71,59 @@
     stripComponents = 4
     include = ["*/.agents/skills/impeccable/**"]
     refreshPeriod = "168h"
+
+[".agents/skills/hyperframes"]
+    type = "archive"
+    url = "https://github.com/heygen-com/hyperframes/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/hyperframes/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/hyperframes-cli"]
+    type = "archive"
+    url = "https://github.com/heygen-com/hyperframes/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/hyperframes-cli/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/hyperframes-registry"]
+    type = "archive"
+    url = "https://github.com/heygen-com/hyperframes/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/hyperframes-registry/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/media-use"]
+    type = "archive"
+    url = "https://github.com/heygen-com/hyperframes/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/media-use/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/reverse-any-video"]
+    type = "archive"
+    url = "https://github.com/heygen-com/hyperframes/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/reverse-any-video/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/slideshow"]
+    type = "archive"
+    url = "https://github.com/heygen-com/hyperframes/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/slideshow/**"]
+    refreshPeriod = "168h"
+
+[".agents/skills/style-sampling"]
+    type = "archive"
+    url = "https://github.com/heygen-com/hyperframes/archive/HEAD.tar.gz"
+    exact = true
+    stripComponents = 3
+    include = ["*/skills/style-sampling/**"]
+    refreshPeriod = "168h"
