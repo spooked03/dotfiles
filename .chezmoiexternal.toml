@@ -127,3 +127,19 @@
     stripComponents = 3
     include = ["*/skills/style-sampling/**"]
     refreshPeriod = "168h"
+
+# mpv uosc UI, pulled from official GitHub releases.
+[".config/mpv/scripts/uosc"]
+    type = "archive"
+    url = "https://github.com/tomasklaen/uosc/releases/latest/download/uosc.zip"
+    exact = true
+    stripComponents = 2
+    include = ["scripts/uosc/**"]
+    refreshPeriod = "168h"
+
+[".config/mpv/fonts"]
+    type = "archive"
+    url = "https://github.com/tomasklaen/uosc/releases/latest/download/uosc.zip"
+    stripComponents = 1
+    include = ["fonts/**"]
+    refreshPeriod = "168h"
