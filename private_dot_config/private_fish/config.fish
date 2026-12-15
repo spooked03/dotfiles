@@ -4,6 +4,7 @@ end
 
 zoxide init fish | source
 fzf --fish | source
+test -f ~/.config/fzf/themes/noctalia.fish; and source ~/.config/fzf/themes/noctalia.fish
 
 #alias yay="paru"
 alias nano="micro"
