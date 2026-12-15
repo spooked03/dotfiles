@@ -86,62 +86,6 @@
             "process-limit": "100"
          }
       },
-      "@luolei/store.raycast.karakeep": {
-{{ if eq (get . "deviceRole") "laptop" }}         "enabled": false
-{{ else }}         "preferences": {
-            "language": "en",
-            "apiUrl": {{ .karakeepUrl | toJson }},
-            "prefillUrlFromBrowser": false,
-            "showWebsitePreview": true,
-            "displayBookmarkPreview": false,
-            "displayTags": true,
-            "displayCreatedAt": true,
-            "displayDescription": true,
-            "displayNote": false,
-            "displayBookmarkStatus": false,
-            "displaySummary": true,
-            "verboseLogging": false,
-            "linkMainAction": "openInBrowser"
-         },
-         "entrypoints": {
-            "backups": {
-               "enabled": false
-            },
-            "bookmarks": {
-               "enabled": true
-            },
-            "createBookmark": {
-               "enabled": false
-            },
-            "createList": {
-               "enabled": false
-            },
-            "createNote": {
-               "enabled": false
-            },
-            "highlights": {
-               "enabled": false
-            },
-            "lists": {
-               "enabled": false
-            },
-            "notes": {
-               "enabled": false
-            },
-            "quickBookmark": {
-               "enabled": false
-            },
-            "stats": {
-               "enabled": false
-            },
-            "tags": {
-               "enabled": false
-            },
-            "updateKarakeep": {
-               "enabled": false
-            }
-         }
-{{ end }}      },
       "@selfxplanatorium/store.vicinae.fff-search": {
          "preferences": {
             "roots": "~",
