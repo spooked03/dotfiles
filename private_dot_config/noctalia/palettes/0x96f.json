@@ -1,0 +1,93 @@
+{
+  "version": 2,
+  "dark": {
+    "surface": "#262427",
+    "on_surface": "#fcfcfa",
+    "surface_container": "#323033",
+    "on_surface_variant": "#c1bfc1",
+    "outline_variant": "#545452",
+    "hover": "#aee8f4",
+    "on_hover": "#262427",
+    "terminal": {
+      "normal": {
+        "black": "#262427",
+        "red": "#ff7272",
+        "green": "#bcdf59",
+        "yellow": "#ffca58",
+        "blue": "#49cae4",
+        "magenta": "#a093e2",
+        "cyan": "#aee8f4",
+        "white": "#fcfcfa"
+      },
+      "bright": {
+        "black": "#545452",
+        "red": "#ff8787",
+        "green": "#c6e472",
+        "yellow": "#ffd271",
+        "blue": "#64d2e8",
+        "magenta": "#aea3e6",
+        "cyan": "#baebf6",
+        "white": "#fcfcfa"
+      },
+      "background": "#262427",
+      "foreground": "#fcfcfa",
+      "cursor": "#fcfcfa",
+      "cursor_text": "#000000",
+      "selection_fg": "#262427",
+      "selection_bg": "#fcfcfa"
+    },
+    "primary": "#49cae4",
+    "on_primary": "#262427",
+    "secondary": "#a093e2",
+    "on_secondary": "#262427",
+    "tertiary": "#bcdf59",
+    "on_tertiary": "#262427",
+    "error": "#ff7272",
+    "on_error": "#262427"
+  },
+  "light": {
+    "surface": "#262427",
+    "on_surface": "#fcfcfa",
+    "surface_container": "#323033",
+    "on_surface_variant": "#c1bfc1",
+    "outline_variant": "#545452",
+    "hover": "#aee8f4",
+    "on_hover": "#262427",
+    "terminal": {
+      "normal": {
+        "black": "#262427",
+        "red": "#ff7272",
+        "green": "#bcdf59",
+        "yellow": "#ffca58",
+        "blue": "#49cae4",
+        "magenta": "#a093e2",
+        "cyan": "#aee8f4",
+        "white": "#fcfcfa"
+      },
+      "bright": {
+        "black": "#545452",
+        "red": "#ff8787",
+        "green": "#c6e472",
+        "yellow": "#ffd271",
+        "blue": "#64d2e8",
+        "magenta": "#aea3e6",
+        "cyan": "#baebf6",
+        "white": "#fcfcfa"
+      },
+      "background": "#262427",
+      "foreground": "#fcfcfa",
+      "cursor": "#fcfcfa",
+      "cursor_text": "#000000",
+      "selection_fg": "#262427",
+      "selection_bg": "#fcfcfa"
+    },
+    "primary": "#49cae4",
+    "on_primary": "#262427",
+    "secondary": "#a093e2",
+    "on_secondary": "#262427",
+    "tertiary": "#bcdf59",
+    "on_tertiary": "#262427",
+    "error": "#ff7272",
+    "on_error": "#262427"
+  }
+}
