@@ -1,0 +1,4 @@
+schema_version = 1
+
+[browser]
+restore_last_window = true
