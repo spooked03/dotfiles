@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Merge shared Antigravity CLI settings while preserving machine-local state."""
+
+import json
+import sys
+
+HOME = {{ .chezmoi.homeDir | quote }}
+
+BASELINE_PERMISSIONS = [
+    "command(gh)",
+    "command(ls)",
+    "mcp(linear/list_projects)",
+    "mcp(linear/list_documents)",
+    "mcp(linear/list_issues)",
+    "command(mkdir)",
+    "command(git push origin main)",
+    "mcp(linear-personal/list_issues)",
+    "mcp(linear/list_issue_labels)",
+    "mcp(linear/get_issue)",
+    "mcp(linear/save_issue)",
+    "command(git push origin feat/issue-19-weather-eval main)",
+    "command(git fetch)",
+    "command(git reset --hard origin/main)",
+    "command(git remote)",
+    "command(git log)",
+    "command(rg)",
+    "command(which)",
+    "mcp(linear/list_users)",
+    "command(git checkout)",
+    "mcp(linear/get_workspace)",
+    "mcp(linear-personal/get_workspace)",
+    "mcp(linear/list_teams)",
+    "mcp(linear/save_project)",
+    "mcp(linear/save_issue_label)",
+    "mcp(linear/retire_issue_label)",
+    "command(git pull)",
+    "mcp(linear/whoami)",
+    "mcp(linear-personal/whoami)",
+    "mcp(linear-personal/list_teams)",
+    "mcp(linear/list_cycles)",
+    "mcp(linear/get_status_updates)",
+    "mcp(linear/list_comments)",
+    "mcp(linear/list_diffs)",
+    "mcp(linear/list_issue_statuses)",
+    "mcp(linear/list_project_labels)",
+    "command(chezmoi)",
+    "command(opencode)",
+    f"read_file({HOME}/.agents/skills)",
+]
+
+BASELINE_TRUSTED_WORKSPACES = [
+    HOME,
+    f"{HOME}/.local/share/chezmoi",
+]
+
+
+def merge_unique(existing, additions):
+    result = []
+    seen = set()
+    for item in list(existing) + list(additions):
+        if item not in seen:
+            seen.add(item)
+            result.append(item)
+    return result
+
+
+raw = sys.stdin.read()
+if raw.strip():
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        sys.exit(f"Cannot parse Antigravity CLI settings.json ({exc}); leaving file unchanged.")
+    if not isinstance(data, dict):
+        sys.exit("Antigravity CLI settings.json root must be a JSON object; leaving file unchanged.")
+else:
+    data = {}
+
+data["allowNonWorkspaceAccess"] = True
+data.setdefault("model", "Gemini 4 Neon (Medium)")
+
+orchestrator = data.get("orchestrator")
+if not isinstance(orchestrator, dict):
+    orchestrator = {}
+    data["orchestrator"] = orchestrator
+orchestrator.setdefault("executor", "Gemini 4 Neon (Medium)")
+
+permissions = data.get("permissions")
+if not isinstance(permissions, dict):
+    permissions = {}
+    data["permissions"] = permissions
+allow = permissions.get("allow")
+if not isinstance(allow, list):
+    allow = []
+permissions["allow"] = merge_unique(allow, BASELINE_PERMISSIONS)
+
+trusted = data.get("trustedWorkspaces")
+if not isinstance(trusted, list):
+    trusted = []
+data["trustedWorkspaces"] = merge_unique(trusted, BASELINE_TRUSTED_WORKSPACES)
+
+sys.stdout.write(json.dumps(data, indent=2) + "\n")
