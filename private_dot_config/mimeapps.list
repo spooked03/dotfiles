@@ -1,12 +1,14 @@
 [Added Associations]
 application/octet-stream=org.kde.kate.desktop;
 application/pdf=okularApplication_pdf.desktop;
+application/typescript=dev.zed.Zed.desktop;
 application/vnd.comicbook+zip=okularApplication_pdf.desktop;
 application/vnd.comicbook-rar=okularApplication_pdf.desktop;
 application/x-bzpdf=okularApplication_pdf.desktop;
 application/x-ext-pdf=okularApplication_pdf.desktop;
 application/x-gzpdf=okularApplication_pdf.desktop;
-image/jpeg=qview-7.1-x86_64.desktop;
+image/jpeg=com.interversehq.qView.desktop;
+image/png=com.interversehq.qView.desktop;
 video/matroska=mpv.desktop;
 video/mp4=mpv.desktop;
 video/quicktime=mpv.desktop;
@@ -15,13 +17,15 @@ x-scheme-handler/nxm=DMM-handler.desktop;
 [Default Applications]
 application/octet-stream=org.kde.kate.desktop
 application/pdf=okularApplication_pdf.desktop
+application/typescript=dev.zed.Zed.desktop
 application/vnd.comicbook+zip=okularApplication_pdf.desktop
 application/vnd.comicbook-rar=okularApplication_pdf.desktop
 application/x-bzpdf=okularApplication_pdf.desktop
 application/x-ext-pdf=okularApplication_pdf.desktop
 application/x-gzpdf=okularApplication_pdf.desktop
 application/x-ms-solution=rider.desktop
-image/jpeg=qview-7.1-x86_64.desktop
+image/jpeg=com.interversehq.qView.desktop
+image/png=com.interversehq.qView.desktop
 inode/directory=dev.noctalia.luciole.desktop
 text/html=helium.desktop
 text/markdown=obsidian.desktop
