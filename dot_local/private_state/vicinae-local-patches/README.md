@@ -25,7 +25,6 @@ https://github.com/vicinaehq/vicinae/blob/v0.29.2/src/server/src/extension/views
 - This README, `fff-search-fallback.patch`, and `test-fallback-reset.cjs` in
   `~/.local/state/vicinae-local-patches/`.
 - `~/.config/vicinae/settings.json`, rendered from a template.
-- The existing `dms-charcoal-lavender.toml` theme and DMS settings extension.
 
 Install FFF Search through Vicinae before restoring its patched bundle on a new
 machine: the other extension assets and native daemon dependencies are not
@@ -68,19 +67,3 @@ patch --dry-run -p1 -d /path/to/bundle-directory < ~/.local/state/vicinae-local-
 
 One existing daemon JSON.parse robustness diagnostic was left unchanged; it is
 unrelated to selection handling.
-
-## Private Karakeep configuration
-
-The tracked Vicinae template contains only `{{ .karakeepUrl | toJson }}`, not the
-server URL or an API key. Set the URL locally on each machine in
-`~/.config/chezmoi/chezmoi.toml` before applying the settings:
-
-```toml
-[data]
-karakeepUrl = "https://your-private-server/"
-```
-
-This local file is ignored by chezmoi and should have permissions `0600`. The
-rendered URL is still visible locally (including in rendered diffs). Edit the
-tracked template with `chezmoi edit ~/.config/vicinae/settings.json`; do not
-blindly re-add the live settings, which could copy private data into the source.

@@ -26,7 +26,7 @@
         "-y",
         "chrome-devtools-mcp@latest",
         "--executable-path=/usr/bin/helium-browser",
-        "--user-data-dir=/home/nessie/.local/share/helium-brightspace-profile",
+        "--user-data-dir={{ .chezmoi.homeDir }}/.local/share/helium-brightspace-profile",
         "--no-usage-statistics",
         "--no-performance-crux"
       ]

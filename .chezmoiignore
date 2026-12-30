@@ -1,3 +1,6 @@
+# Repository documentation; do not deploy to $HOME.
+README.md
+
 # Keep machine-local template data out of the source state.
 .config/chezmoi/chezmoi.toml
 

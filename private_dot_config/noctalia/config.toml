@@ -1,14 +1,7 @@
-# Minimal trial settings. Do not change application themes or Niri configuration.
+# Base Noctalia settings (UI-managed runtime state lives in ~/.local/state/noctalia/settings.toml).
 [shell]
 polkit_agent = true
 telemetry_enabled = false
-
-[theme.templates]
-enable_builtin_templates = false
-enable_community_templates = false
-
-[wallpaper.default]
-path = "/usr/share/noctalia/assets/noctalia-wallpaper.png"
 
 [backdrop]
 enabled = false
@@ -21,6 +14,5 @@ enable_ddcutil = true
 start = ["launcher", "wallpaper", "workspaces", "active_window"]
 
 [widget.active_window]
-display = "text_only"
 max_length = 260
 title_scroll = "on_hover"
